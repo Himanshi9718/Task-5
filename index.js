@@ -18,17 +18,17 @@ async function checkWeather(city) {
   document.querySelector(".wind").innerHTML = data.wind.speed + "km/h";
 
   if (data.weather[0].main == "Clouds") {
-    weatherIcon.src = "cloudy.png";
+    weatherIcon.src = "assests/cloudy.png";
   } else if (data.weather[0].main == "Clear") {
-    weatherIcon.src = "clear.jpg";
+    weatherIcon.src = "assests/clear.jpg";
   } else if (data.weather[0].main == "Rain") {
-    weatherIcon.src = "rainy.png";
+    weatherIcon.src = "assests/rainy.png";
   } else if (data.weather[0].main == "Mist") {
-    weatherIcon.src = "mist.png";
+    weatherIcon.src = "assests/mist.png";
   } else if (data.weather[0].main == "Snow") {
-    weatherIcon.src = "snow.png";
+    weatherIcon.src = "assests/snow.png";
   } else if (data.weather[0].main == "Drizzle") {
-    weatherIcon.src = "drizzle.png";
+    weatherIcon.src = "assests/drizzle.png";
   }
 }
 
